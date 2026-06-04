@@ -814,13 +814,13 @@
             {
               "id": "c1",
               "name": "apifyToken",
-              "value": "apify_api_pgr3BheDfQgSZzmWlMwcFhROtw6Djk1GpQOk",
+              "value": "apify_api_pgr3BheDfQgSZzmWlMwcFhROtw6Djk1XXX",
               "type": "string"
             },
             {
               "id": "c2",
               "name": "firecrawlKey",
-              "value": "fc-f78bcad2b52345a18dd7338ad0597f66",
+              "value": "fc-f78bcad2b52345a18dd7338adXXX",
               "type": "string"
             },
             {
